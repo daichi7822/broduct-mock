@@ -1,0 +1,29 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BroCreation Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <div class="flex flex-col fixed right-2 bottom-4">
+    <button class="w12 mb-2" onclick="location.href='./create.html'"><img src="./img/plus.svg" alt=""></button>
+    <button class="w-12" id="update_button"><img src="./img/update.svg" alt=""></button>
+  </div>
+  <section class="text-gray-600 body-font">
+    <div class="container px-5 py-24 mx-auto">
+      <div class="flex flex-wrap -m-4" id="my_sortable">
+        <!-- ここから繰り返し -->
+        
+        <!-- ここまで -->
+      </div>
+    </div>
+  </section>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+  <script src="./js/main.js"></script>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
+</html>

@@ -1,0 +1,93 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BroCreation Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+<div id="loading" class="loading-animation">
+<div></div>
+<div></div>
+<div></div>
+</div>
+
+<style>
+  .loading-animation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: opacity 2s ease-out;
+  opacity: 1;
+}
+
+.loading-animation > div {
+  width: 10px;
+  height: 10px;
+  margin: 2px;
+  background-color: #333;
+  border-radius: 50%;
+  animation: loading 1s ease-in-out infinite;
+}
+
+.loading-animation > div:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-animation > div:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+section {
+  display: hidden;
+  opacity: 0; /* 初期状態では透明 */
+  transition: visibility 0s, opacity 2s ease-out; /* 透過効果と表示状態の変更の設定 */
+}
+
+@keyframes loading {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+</style>
+
+  <section id="section" class="text-gray-600 body-font">
+    <div class="container px-5 py-24 mx-auto">
+      <div class="flex flex-wrap -m-4">
+        <!-- ここから繰り返し -->
+        
+        <!-- ここまで -->
+      </div>
+    </div>
+  </section>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+  <script src="./js/main.js"></script>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
+</html>
+
+<script>
+  window.onload = function() {
+    // ローディング画面の透明度を徐々に下げる
+    var loadingScreen = document.getElementById('loading');
+    var mainContent = document.getElementById('section');
+    loadingScreen.style.opacity = '0';
+    
+    // ローディング画面が完全に透明になったら非表示にし、メインコンテンツを表示する
+    setTimeout(function() {
+      loadingScreen.style.display = 'none';
+      mainContent.style.display = 'visible';
+      mainContent.style.opacity = '1';
+    }, 1000); // 透明になるのに使用する時間（ミリ秒）をここで調整
+  };
+</script>

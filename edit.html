@@ -1,0 +1,62 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成果物管理画面</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/edit.js"></script>
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+  <h1 class="my-8 mx-auto w-fit text-xl">UPDATA</h1>
+  <form id="form" action="#" method="POST" class="w-80 mx-auto" enctype="multipart/form-data" onsubmit="return false;">
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">Title</label>
+      <input type="text" value="" name="title" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">説明文</label>
+      <textarea type="text"  name="text" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+      </textarea>
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">カテゴリ</label>
+      <select name="category" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+        <option value=""></option>
+        <option value="HP" >HP</option>
+        <option value="LP" >LP</option>
+        <option value="HPWithSystem" >システム付きHP</option>
+        <option value="EC" >EC</option>
+      </select>
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">画像</label>
+      <input type="file" value="" name="image" id="image_input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 image_input">
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">保存DIR名</label>
+      <input type="text" value="" name="path" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">期間</label>
+      <input type="text" value="" name="devTime" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">価格</label>
+      <input type="text" value="" name="devCost" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+    </div>
+    <div class="mb-6">
+      <label for="default-input" class="block mb-0 text-lg font-medium text-gray-900">表示設定</label>
+      <select name="status" id="default-input" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 status_select_box">
+        <option value="表示" >表示</option>
+        <option value="非表示" >非表示</option>
+        <option value="削除" >削除</option>
+      </select>
+    </div>
+    <button id="edit_button" type="submit" class="w-36 mx-auto block text-white bg-neutral-500 border-4 border-neutral-600 rounded hover:bg-neutral-600 focus:outline-none font-medium rounded-lg text-sm sm:w-auto px-5 py-2.5 text-center">保存</button>
+  </form>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
+</html>
